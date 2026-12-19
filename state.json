@@ -1213,7 +1213,6 @@
   "SL-137730"
  ],
  "soldout": {
-  "KBRU-400993": false,
   "KBRU-400994": false,
   "KBRU-400995": false,
   "KBRU-400996": false,
@@ -1318,8 +1317,7 @@
   "KBRU-406951": false,
   "KBRU-406952": false,
   "KBRU-406953": false,
-  "KBRU-406954": false,
-  "KBRU-408450": false
+  "KBRU-406954": false
  },
  "had_any": true,
  "checked_hos": [
