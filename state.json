@@ -526,6 +526,7 @@
   "KBRU-408445",
   "KBRU-408449",
   "KBRU-408450",
+  "KBRU-408586",
   "KHAS-218903",
   "KHAS-218906",
   "KHAS-218909",
@@ -1213,12 +1214,10 @@
   "SL-137730"
  ],
  "soldout": {
-  "KBRU-401023": false,
   "KBRU-401024": false,
   "KBRU-401025": false,
   "KBRU-401026": false,
   "KBRU-401027": false,
-  "KBRU-401028": false,
   "KBRU-401029": false,
   "KBRU-401030": false,
   "KBRU-401031": false,
@@ -1299,7 +1298,8 @@
   "KBRU-406952": false,
   "KBRU-406953": false,
   "KBRU-406954": false,
-  "KBRU-408450": false
+  "KBRU-408450": false,
+  "KBRU-408586": false
  },
  "had_any": true,
  "checked_hos": [
